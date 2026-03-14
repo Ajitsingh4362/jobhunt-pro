@@ -1,0 +1,26 @@
+# JobHunt Pro - Dependencies
+# Install with: pip install -r requirements.txt
+
+# UI
+# tkinter is built into Python 3.x (no pip install needed)
+
+# Charts (optional but recommended)
+matplotlib>=3.7.0
+
+# Excel import/export
+openpyxl>=3.1.0
+
+# Image/icon generation
+Pillow>=10.0.0
+
+# PDF reading for Resume Tailor (optional)
+# PyMuPDF>=1.23.0   # Uncomment if you need PDF import
+
+# Packaging (run separately to build .exe)
+# pyinstaller>=6.0.0
+
+# Optional: AI features (if Anthropic API key provided)
+# anthropic>=0.25.0
+
+# Standard library (already included in Python 3.x):
+# sqlite3, tkinter, threading, urllib, json, os, re, datetime, webbrowser

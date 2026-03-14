@@ -1,0 +1,1 @@
+# JobHunt Pro modules package
